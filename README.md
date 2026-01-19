@@ -105,6 +105,6 @@ src/
 
 This project originated as a university cryptography lab and was extended to reflect real-world security and fraud-detection scenarios.
 
-👤 Author
+## Author
+
 **Mainuddin Monsur Robin**
-Security-aware implementation with fraud detection perspective
